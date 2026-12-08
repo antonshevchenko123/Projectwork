@@ -1,178 +1,160 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Моє портфоліо</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Моє портфоліо</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: silver;
+  color: black;
+}
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: silver;
-            color: black;
-        }
+header {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
 
-        header {
-            background-color: navy;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
+header h1 {
+  margin: 0;
+}
 
-        header h1 {
-            margin: 0;
-        }
+main {
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid gray;
+  border-radius: 8px;
+}
 
-        main {
-            max-width: 800px;
-            margin: 25px auto;
-            padding: 20px;
-            background-color: white;
-            border: 1px solid gray;
-            border-radius: 8px;
-        }
+.content {
+  background-color: white;
+  border: 1px solid gray;
+  border-radius: 8px;
+  padding: 20px;
+}
 
-        .content {
-            background-color: white;
-            border: 1px solid gray;
-            border-radius: 8px;
-            padding: 20px;
-        }
+.container {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
 
-        .container {
-            display: flex;
-            align-items: center;
-            gap: 25px;
-        }
+.photo {
+  width: 180px;
+  height: 200px;
+  background-color: gray;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 1px solid black;
+  flex-shrink: 0;
+  overflow: hidden;
+}
 
-        .photo {
-            width: 180px;
-            height: 200px;
-            background-color: gray;
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            border: 1px solid black;
-            flex-shrink: 0;
-            overflow: hidden;
-        }
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
-        .photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+.info {
+  background-color: silver;
+  padding: 15px 20px;
+  border-radius: 8px;
+  flex: 1;
+}
 
-        .info {
-            background-color: silver;
-            padding: 15px 20px;
-            border-radius: 8px;
-            flex: 1;
-        }
+.info h2 {
+  margin-top: 0;
+  color: navy;
+}
 
-        .info h2 {
-            margin-top: 0;
-            color: navy;
-        }
+.info p {
+  margin: 10px 0;
+  font-size: 16px;
+}
 
-        .info p {
-            margin: 10px 0;
-            font-size: 16px;
-        }
+.interests {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
 
-        .interests {
-            background-color: white;
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 20px;
-        }
+.interests h2 {
+  margin-top: 0;
+  color: navy;
+}
 
-        .interests h2 {
-            margin-top: 0;
-            color: navy;
-        }
+.interests ul {
+  padding-left: 20px;
+}
 
-        .interests ul {
-            padding-left: 20px;
-        }
+.interests li {
+  margin: 10px 0;
+  font-size: 16px;
+}
 
-        .interests li {
-            margin: 10px 0;
-            font-size: 16px;
-        }
+footer {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
 
-        footer {
-            background-color: navy;
-            color: white;
-            text-align: center;
-            padding: 15px;
-            margin-top: 30px;
-        }
-
-        footer p {
-            margin: 5px 0;
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                flex-direction: column;
-            }
-
-            .info {
-                width: 100%;
-                box-sizing: border-box;
-            }
-        }
-    </style>
+footer p {
+  margin: 5px 0;
+}
+</style>
 </head>
-
 <body>
 
-    <header>
-        <h1>Моє портфоліо</h1>
-    </header>
+<header>
+  <h1>Моє портфоліо</h1>
+</header>
 
-    <main id="home">
+<main id="home">
+  <div class="content" id="about">
+    <div class="container">
+      <div class="photo">
+        <img src="photo.jpg" alt="Моє фото">
+      </div>
 
-        <div class="content" id="about">
-            <div class="container">
-                <div class="photo">
-                        <img src="photo.jpg" alt="Моє фото">
-                </div>
+      <div class="info">
+        <h2>Про мене</h2>
+        <p><b>Ім'я та прізвище:</b> Антон Шевченко</p>
+        <p><b>Дата народження:</b> 17.01.2010</p>
+        <p><b>Місце навчання:</b> Ніжинський міський ліцей</p>
+        <p><b>Клас:</b> 2 природничий (англ-мат)</p>
+      </div>
+    </div>
+  </div>
 
-                <div class="info">
-                    <h2>Про мене</h2>
+  <div class="interests" id="interests">
+    <h2>Мої інтереси</h2>
+    <ul>
+      <li>Військова авіація та техніка</li>
+      <li>Комп'ютерні ігри та монтаж відео</li>
+      <li>Математика, фізика та англійська</li>
+      <li>Автомобілі</li>
+      <li>Малювання</li>
+    </ul>
+  </div>
+</main>
 
-                    <p><b>Ім'я та прізвище:</b> Антон Шевченко</p>
-                    <p><b>Дата народження:</b> 17.01.2010</p>
-                    <p><b>Місце навчання:</b> Ніжинський міський ліцей</p>
-                    <p><b>Клас:</b> 2 природничий (англ-мат)</p>
-                </div>
-
-            </div>
-        </div>
-
-        <div class="interests" id="interests">
-            <h2>Мої інтереси</h2>
-
-            <ul>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
-            </ul>
-        </div>
-
-    </main>
-
-    <footer>
-        <p>© 2026 Антон Шевченко</p>
-        <p>Моє особисте портфоліо</p>
-    </footer>
+<footer>
+  <p>© 2026 Антон Шевченко</p>
+  <p>Моє особисте портфоліо</p>
+</footer>
 
 </body>
 </html>
