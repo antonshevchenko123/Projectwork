@@ -1,3 +1,4 @@
+Index html
 <!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -114,16 +115,29 @@ footer {
 footer p {
   margin: 5px 0;
 }
+
+.menu {
+  display: inline-block;
+  background-color: white;
+  color: navy;
+  text-decoration: none;
+  padding: 15px 30px;
+  border: 1px solid silver;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 5px;
+}
 </style>
 </head>
 <body>
 
 <header>
   <h1>Моє портфоліо</h1>
-  <nav class="menu">
-  <a href="index.html">Про мене</a>
-  <a href="myworld.html">Мої інтереси</a>
-  <a href="#contacts">Контакти</a>
+  <nav>
+    <a href="index.html" class="menu">Головна</a>
+    <a href="#about" class="menu">Про мене</a>
+    <a href="#contacts" class="menu">Контакти</a>
   </nav>
 </header>
 
